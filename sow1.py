@@ -1,4 +1,3 @@
 
 print("Hi there! I have something to tell you... ")
-print(f"{"Sowjanya varaganti"}, will you be my special someone? ")
-print("I promise to always make you smile! ")
+print("Today is friday ")
